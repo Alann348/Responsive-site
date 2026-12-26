@@ -4,6 +4,8 @@
     --bg: #0a0a12;
     --panel: #161625;
     --text: #e6e6f0;
+    --accent-2:  #ff2a6d;
+    --link:  #fcee0a;
 
 }
 
@@ -28,7 +30,7 @@ h1 {
 }
 
 h2 {
-    color: #451c7a;
+    color: var(--accent-2);
     font-size: 1.375rem;
     margin-top: 0;
 }
@@ -44,23 +46,20 @@ p {
 .subheading {
     display: block;
     font-size: 1rem;
-    color: #d0aaff;
+    color: var(--accent-2);
 }
 
-.section-two h2 {
-    color: inherit;
-}
 
 /* ----- LINKS ----- */
 
 a {
-    color: #ef5839;
+    color: var(--link);
     text-decoration: underline dotted; 
 }
 
 a:hover, 
 a:active {
-    color: #d4b44c;
+    color: var(--accent-2);
 }
 
 .btn {
@@ -75,24 +74,26 @@ a:active {
 }
 
 .btn-dark {
-    color: whitesmoke;
+    color: var(--panel);
     background: var(--accent);
 }
 
 .btn-mid {
     color: var(--accent); 
-    background: #f0e0ff; 
+    background: var(--panel);
+    border: 1px solid var(--accent);
 }
 
 .btn-light {
     color: var(--accent); 
-    background: whitesmoke;
+    background: var(--panel);
+    border: 1px solid var(--accent);
 }
 
 .btn:hover, 
 .btn:active {
-    color: #2b238a;
-    background-color: #f3e885;
+    color: var(--accent-2);
+    background-color: var(--link);
 }
 
 /* ----- LAYOUT ----- */
